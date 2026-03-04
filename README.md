@@ -1,4 +1,4 @@
-<h1 align="center">Hi there, I'm Tatah Whitney 👋</h1>
+<h1 align="center">Hi there, I'm Tatah Withney 👋</h1>
 
 <p align="center">
   <em>Builder · Thinker · Problem Analyst · Lifelong Learner</em>
@@ -64,12 +64,10 @@ This GitHub is home to my personal projects and programs, including:
 
 ## 🎯 Goals
 
-```
-✔ Build a portfolio of clean, well-documented programs
-✔ Share knowledge through code and collaboration  
-✔ Grow as a developer across multiple domains
-✔ Connect with others who love to build and solve
-```
+- ✔ Build a portfolio of clean, well-documented programs
+- ✔ Share knowledge through code and collaboration
+- ✔ Grow as a developer across multiple domains
+- ✔ Connect with others who love to build and solve
 
 ---
 
@@ -77,6 +75,12 @@ This GitHub is home to my personal projects and programs, including:
 
 I'm open to **collaboration, feedback, and learning from the community**.  
 If you find something useful here, feel free to fork it, star it, or reach out!
+
+[![GitHub](https://img.shields.io/badge/GitHub-tatahwithney-181717?style=flat&logo=github&logoColor=white)](https://github.com/tatahwithney)
+[![X](https://img.shields.io/badge/X-@tatahwithney-000000?style=flat&logo=x&logoColor=white)](https://x.com/tatahwithney)
+[![Discord](https://img.shields.io/badge/Discord-twithney-5865F2?style=flat&logo=discord&logoColor=white)](https://discord.com/users/1468611355899854970)
+
+---
 
 <p align="center">
   <em>"First, solve the problem. Then, write the code." – John Johnson</em>
