@@ -75,6 +75,6 @@ The goal is bigger than becoming a developer.
 ## Connect
 
 - **X:** [@tatahwithney](https://x.com/tatahwithney)
-- **Facebook:** [Tatah Withney](https://www.facebook.com/)
-- **LinkedIn:** [Tatah Withney](https://www.linkedin.com/)
+- **Facebook:** [Tatah Withney](https://www.facebook.com/tatahwithney)
+- **LinkedIn:** [Tatah Withney](https://www.linkedin.com/in/tatahwithney)
 - **GitHub:** [tatahwithney](https://github.com/tatahwithney)
